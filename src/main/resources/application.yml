@@ -3,7 +3,7 @@ spring:
     name: spring-data-jpa
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/spring_data_jpa_db
+    url: jdbc:postgresql://localhost:5436/spring_dj_db
     username: datajpauser
     password: datajpapass
     driver-class-name: org.postgresql.Driver
@@ -30,7 +30,7 @@ spring:
     baseline-on-migrate: true
 
 server:
-  port: 8080
+  port: 8086
 
 logging:
   level:
